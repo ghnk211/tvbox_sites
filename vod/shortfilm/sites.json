@@ -186,7 +186,7 @@
       "name": "黄豆🪙_000000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"huangdou\", \"pwdEncryption\": \"$2a$10$UhHNT/dWzYXmF0Ype2QY/uE58nsjKa4s.n6dF3K6Mu5ogeH2/LtZ6\"}",
+      "ext": "{\"platform\": \"huangdou\", \"pwdEncryption\": \"$2a$10$E/I.p/VgclamVMnU8ybPL.SDY2Jye88395yZkbTIQIbbn5XssKdHW\"}",
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1
@@ -196,7 +196,7 @@
       "name": "黄豆2_000000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"huangdou2\", \"pwdEncryption\": \"$2a$10$17GH2gl2mKZ3J5BVByxoTOWjF.EnqQfuMubtJiNN.OOjzMxX1MQFa\"}",
+      "ext": "{\"platform\": \"huangdou2\", \"pwdEncryption\": \"$2a$10$vc1miJU59cLAdZDpQtqriO25b5vZh5NVaa7lhDK/Sr2NFtVmHoaw.\"}",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
@@ -206,7 +206,7 @@
       "name": "黄果_000000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"huangguo\", \"pwdEncryption\": \"$2a$10$RA.K6ylVXWp42Rj1ZYseu.JETcnP31/xYasPAUImFEhIv5MvxzoW.\"}",
+      "ext": "{\"platform\": \"huangguo\", \"pwdEncryption\": \"$2a$10$6mZNeczc.iWBsocnviLCKeBBirJ08eGOgDmfPQVqcfz4Unm46NXVy\"}",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
@@ -216,17 +216,7 @@
       "name": "黄果2_000000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"huangguo2\", \"pwdEncryption\": \"$2a$10$R3EuZtQjfqJPFDYdla7XFOCKHiG6mwUVlo9mhGR7MZ2i2MH7aiYzy\"}",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1
-    },
-    {
-      "key": "spider_huangguoold",
-      "name": "黄果旧版",
-      "type": 3,
-      "api": "./spider.py",
-      "ext": "{\"platform\": \"huangguoold\"}",
+      "ext": "{\"platform\": \"huangguo2\", \"pwdEncryption\": \"$2a$10$kZuqoO5vrFKKfTc8IqLbcOJ0jptkxMJ0YZcpfbMTSscCGMaaybD7q\"}",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
@@ -236,7 +226,7 @@
       "name": "黄菊_000000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"huangju\", \"pwdEncryption\": \"$2a$10$IezjegDzbGtLbsf5PdN8WuNVxZswXqTYwcW0cSwaR0cH8HsYzq502\"}",
+      "ext": "{\"platform\": \"huangju\", \"pwdEncryption\": \"$2a$10$50COca3KQcCnsTvXLvO93OcggSJCqqchaHZx70AXObe8pu0HNzVV6\"}",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
@@ -246,7 +236,7 @@
       "name": "51短剧_000000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"dj51\", \"pwdEncryption\": \"$2a$10$YwmhcjEdc5zzkiA7HZ4G2OBfy9oaTXnPfMyGtQcsqLLC/.rUUPjMu\"}",
+      "ext": "{\"platform\": \"dj51\", \"pwdEncryption\": \"$2a$10$rM0fTn2zPf0rh4VZTdHSbevG1f2Smq/BUZtrd9gSGyByQHGR/g9wG\"}",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
@@ -256,17 +246,7 @@
       "name": "橙果_000000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"chengguo\", \"pwdEncryption\": \"$2a$10$C5dokpLjcwQMNxUzjNuCAucwXnduFtUrhl4W3/YIA8IplhJ9E6u3y\"}",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1
-    },
-    {
-      "key": "spider_kuangbiao",
-      "name": "狂飙",
-      "type": 3,
-      "api": "./spider.py",
-      "ext": "{\"platform\": \"kuangbiao\"}",
+      "ext": "{\"platform\": \"chengguo\", \"pwdEncryption\": \"$2a$10$qaGCv/f6PZooLdV1W..x8.Yb/sWs/amiwDYoEe46UfqcJ/7BaJ.t2\"}",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
@@ -276,7 +256,7 @@
       "name": "2048_000000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"md2048\", \"pwdEncryption\": \"$2a$10$TM3/w/whHa6euPfztboqEObC3Qy025l5FU8B9KcNm/wwLM/IEQz.q\"}",
+      "ext": "{\"platform\": \"md2048\", \"pwdEncryption\": \"$2a$10$QJs7tsoOaK9evZZEb1Io2Oa.IKrtZxjWdWu02b.T1xM/RO5FWvsqu\"}",
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1
