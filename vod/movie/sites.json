@@ -1,0 +1,35 @@
+{
+  "spider": "",
+  "sites": [
+    {
+      "key": "spider_qiyoudy",
+      "name": "奇优影院_000000",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/movie/spider.py",
+      "ext": "{\"platform\": \"qiyoudy\", \"pwdEncryption\": \"$2a$10$E16/WhJBbCmB54tJ4WZrAeSGd7/tjxxX59C2.OOdqov/eKaWkkGTO\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_olevod",
+      "name": "欧乐影院",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/movie/spider.py",
+      "ext": "{\"platform\": \"olevod\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_sanji91",
+      "name": "91三级片_000000",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/movie/spider.py",
+      "ext": "{\"platform\": \"sanji91\", \"pwdEncryption\": \"$2a$10$p9FBuX2h4m8DnWRK3fi5peVSQlzTSqxRKzTfxqdOAvsuLf3UxATna\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "spider": "",
+  "sites": [
+    {
+      "key": "spider_qiyoudy",
+      "name": "奇优影院_000000",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/movie/spider.py",
+      "ext": "{\"platform\": \"qiyoudy\", \"pwdEncryption\": \"$2a$10$E16/WhJBbCmB54tJ4WZrAeSGd7/tjxxX59C2.OOdqov/eKaWkkGTO\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_olevod",
+      "name": "欧乐影院",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/movie/spider.py",
+      "ext": "{\"platform\": \"olevod\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_sanji91",
+      "name": "91三级片_000000",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/movie/spider.py",
+      "ext": "{\"platform\": \"sanji91\", \"pwdEncryption\": \"$2a$10$p9FBuX2h4m8DnWRK3fi5peVSQlzTSqxRKzTfxqdOAvsuLf3UxATna\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_hongguo",
+      "name": "红果",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"hongguo\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_weiguan",
+      "name": "围观",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"weiguan\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_shanhai",
+      "name": "山海",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"shanhai\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_haokan",
+      "name": "好看",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"haokan\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_baidu",
+      "name": "百度",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"baidu\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_xingya",
+      "name": "星芽",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"xingya\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_qimao",
+      "name": "七猫",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"qimao\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_damang",
+      "name": "大芒",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"damang\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_xifan",
+      "name": "西饭",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"xifan\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_xingxing",
+      "name": "星星",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"xingxing\"}",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_yimi",
+      "name": "薏米",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"yimi\"}",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_wusheng",
+      "name": "悟圣",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"wusheng\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_qixing",
+      "name": "七星",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"qixing\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_kuwo",
+      "name": "酷我",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"kuwo\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_niuniu",
+      "name": "牛牛",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"niuniu\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_xifu",
+      "name": "喜福",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"xifu\"}",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_souju",
+      "name": "搜剧AI",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"souju\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_wuwu",
+      "name": "五五",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"wuwu\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_huangdou",
+      "name": "黄豆🪙_000000000",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"huangdou\", \"pwdEncryption\": \"$2a$10$pXDcySXVm3RMwsNV9mAXUORYwjJssv6GOp4f.n7wi7dv1.TgVUdpS\"}",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_huangdou2",
+      "name": "黄豆2_000000000",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"huangdou2\", \"pwdEncryption\": \"$2a$10$nK6hxgIuyTFg5.YmZtR45OvqMCYOypYt/POSWgqbznXdbt4xX19HW\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_huangguo",
+      "name": "黄果_000000000",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"huangguo\", \"pwdEncryption\": \"$2a$10$nw.LNCu90I5fhJGJt1v.ReUu5XpO//HW2LpJ3WRbBAgKTKpHJjbem\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_huangguo2",
+      "name": "黄果2_000000000",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"huangguo2\", \"pwdEncryption\": \"$2a$10$gTDrcV32OWNjBFTbcarWmuZ/.8Q5.P2n3WZA03LTV.4UxY8opRNv2\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_huangguoold",
+      "name": "黄果旧版",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"huangguoold\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_huangju",
+      "name": "黄菊_000000000",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"huangju\", \"pwdEncryption\": \"$2a$10$4CR3BBJbl7fKBH9EQRjtN.PR/AypqFOvah2xIdKZJsbhoZ65QHbRq\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_dj51",
+      "name": "51短剧_000000000",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"dj51\", \"pwdEncryption\": \"$2a$10$ZTj04W5XKvx9fF.JXXuFp.k0KNUhInLheiOxrmfyMgnQ4qep3X5LO\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_chengguo",
+      "name": "橙果_000000000",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"chengguo\", \"pwdEncryption\": \"$2a$10$mXgbaR.CXwgpgDPFxC7pbOaUmFVipEHbNUAkcBYVHKkuJZYi0G4cC\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_kuangbiao",
+      "name": "狂飙",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"kuangbiao\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_md2048",
+      "name": "2048_000000000",
+      "type": 3,
+      "api": "file:///sdcard/Download/vod/shortfilm/spider.py",
+      "ext": "{\"platform\": \"md2048\", \"pwdEncryption\": \"$2a$10$t9Ms91O03ac1qe5IEc6fYOcs0zfNyvTGzFHz8UM9kavV2h0J9yUZu\"}",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1
+    }
+  ],
+  "lives": [
+    {
+      "name": "直播测试",
+      "type": 0,
+      "api": "file:///sdcard/Download/live/live.m3u"
+    }
+  ]
+}
