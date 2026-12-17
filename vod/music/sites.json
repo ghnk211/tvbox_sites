@@ -1,0 +1,25 @@
+{
+  "spider": "",
+  "sites": [
+    {
+      "key": "spider_kuwo_music",
+      "name": "酷我音乐",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"kuwo_music\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_qianqian",
+      "name": "千千音乐",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"qianqian\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    }
+  ]
+}

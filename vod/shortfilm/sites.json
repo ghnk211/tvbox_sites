@@ -186,7 +186,7 @@
       "name": "黄豆🪙_000000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"huangdou\", \"pwdEncryption\": \"$2a$10$E/I.p/VgclamVMnU8ybPL.SDY2Jye88395yZkbTIQIbbn5XssKdHW\"}",
+      "ext": "{\"platform\": \"huangdou\", \"pwdEncryption\": \"$2a$10$MHCvSnZCLEEMBqEn4f4QR..RGM3tbMcbeG3Rnc/ZkA8jH2jBxeBpG\"}",
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1
@@ -196,7 +196,7 @@
       "name": "黄豆2_000000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"huangdou2\", \"pwdEncryption\": \"$2a$10$vc1miJU59cLAdZDpQtqriO25b5vZh5NVaa7lhDK/Sr2NFtVmHoaw.\"}",
+      "ext": "{\"platform\": \"huangdou2\", \"pwdEncryption\": \"$2a$10$qwpEGkNWROZlmbF9drHivuUjlFug6mXHKzX77AbufZDmDSJbRAfE6\"}",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
@@ -206,7 +206,7 @@
       "name": "黄果_000000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"huangguo\", \"pwdEncryption\": \"$2a$10$6mZNeczc.iWBsocnviLCKeBBirJ08eGOgDmfPQVqcfz4Unm46NXVy\"}",
+      "ext": "{\"platform\": \"huangguo\", \"pwdEncryption\": \"$2a$10$eCEkTEVv0yXWUtjZ7Z5y/eb0DmjJ8wTNz0efKkPJHvjPkHczKWk2G\"}",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
@@ -216,7 +216,7 @@
       "name": "黄果2_000000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"huangguo2\", \"pwdEncryption\": \"$2a$10$kZuqoO5vrFKKfTc8IqLbcOJ0jptkxMJ0YZcpfbMTSscCGMaaybD7q\"}",
+      "ext": "{\"platform\": \"huangguo2\", \"pwdEncryption\": \"$2a$10$qdLo/ylVScHZO2oO4PIJ/.Q1vEO9kQrDFvEVtujJEd81d2OIuh9Km\"}",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
@@ -226,7 +226,17 @@
       "name": "黄菊_000000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"huangju\", \"pwdEncryption\": \"$2a$10$50COca3KQcCnsTvXLvO93OcggSJCqqchaHZx70AXObe8pu0HNzVV6\"}",
+      "ext": "{\"platform\": \"huangju\", \"pwdEncryption\": \"$2a$10$/X90JQYFByQFXAOCk5NUSucQO7J4SaD/wDidUFVO8oGyFo9WKmRs2\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_yeguo",
+      "name": "野果",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"yeguo\"}",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
@@ -236,7 +246,7 @@
       "name": "51短剧_000000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"dj51\", \"pwdEncryption\": \"$2a$10$rM0fTn2zPf0rh4VZTdHSbevG1f2Smq/BUZtrd9gSGyByQHGR/g9wG\"}",
+      "ext": "{\"platform\": \"dj51\", \"pwdEncryption\": \"$2a$10$nGMtJsnhuvxN6pmL4QnwU.n8s5UOETwKtIxDh4gqupH72/jKrbzfG\"}",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
@@ -246,7 +256,17 @@
       "name": "橙果_000000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"chengguo\", \"pwdEncryption\": \"$2a$10$qaGCv/f6PZooLdV1W..x8.Yb/sWs/amiwDYoEe46UfqcJ/7BaJ.t2\"}",
+      "ext": "{\"platform\": \"chengguo\", \"pwdEncryption\": \"$2a$10$VewiuoDMvSdPmNJkTvkBAu3oliRNpFmT6J7WE0JcT3Qei8Vb/3vL.\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_huanggua",
+      "name": "黄瓜",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"huanggua\"}",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
@@ -256,8 +276,18 @@
       "name": "2048_000000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"md2048\", \"pwdEncryption\": \"$2a$10$QJs7tsoOaK9evZZEb1Io2Oa.IKrtZxjWdWu02b.T1xM/RO5FWvsqu\"}",
+      "ext": "{\"platform\": \"md2048\", \"pwdEncryption\": \"$2a$10$rN6D3R.VJcdDwog7IGNjXesFAXDTxMpMjXoxOl0pf29IdsdGEwz12\"}",
       "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_canchi",
+      "name": "蚕驰",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"canchi\"}",
+      "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
     }

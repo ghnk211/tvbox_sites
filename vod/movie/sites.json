@@ -6,7 +6,7 @@
       "name": "奇优影院_000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"qiyoudy\", \"pwdEncryption\": \"$2a$10$FljxHBuoAFTr7J4p4aLXOOvR74DTPNb.mHV3X/KvWg45gtyPyBL7W\"}",
+      "ext": "{\"platform\": \"qiyoudy\", \"pwdEncryption\": \"$2a$10$T.ES18EtkAu61V/JWkAW4OOgOn3vHpZeE/d5YhR0zOiVM/1iQO6By\"}",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
@@ -26,7 +26,67 @@
       "name": "91三级片_000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"sanji91\", \"pwdEncryption\": \"$2a$10$G2G7afgzGrAGCPfEuLuTrO.AhKAXD6BHGioC4/gHI1qYI3JEy0wDq\"}",
+      "ext": "{\"platform\": \"sanji91\", \"pwdEncryption\": \"$2a$10$Ov53ilXuFW1iwPTl2m1vcOx58pa.M/wRBVetITW9FdirAdrfrYdp2\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_goldmedal",
+      "name": "金牌影院",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"goldmedal\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_aigua",
+      "name": "爱瓜TV",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"aigua\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_wencai",
+      "name": "文才影视",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"wencai\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_dongpiandi",
+      "name": "懂片帝",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"dongpiandi\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_hetun",
+      "name": "河豚",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"hetun\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_duoduo",
+      "name": "多多影视",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"duoduo\"}",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1

@@ -1,0 +1,55 @@
+{
+  "spider": "",
+  "sites": [
+    {
+      "key": "spider_ximalaya",
+      "name": "喜马拉雅",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"ximalaya\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_yuetingba",
+      "name": "悦听吧",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"yuetingba\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_yitingshu",
+      "name": "易听书网",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"yitingshu\"}",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_i275",
+      "name": "275听书",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"i275\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "spider_tingyou",
+      "name": "听友FM",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"tingyou\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    }
+  ]
+}
