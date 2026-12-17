@@ -6,7 +6,7 @@
       "name": "奇优影院_000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"qiyoudy\", \"pwdEncryption\": \"$2a$10$T.ES18EtkAu61V/JWkAW4OOgOn3vHpZeE/d5YhR0zOiVM/1iQO6By\"}",
+      "ext": "{\"platform\": \"qiyoudy\", \"pwdEncryption\": \"$2a$10$kUqu6LSxcB7vWhFH.dz1DuLy5sJdh99wNUNWriLIgLOx35JZHHtqm\"}",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
@@ -26,7 +26,7 @@
       "name": "91三级片_000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"sanji91\", \"pwdEncryption\": \"$2a$10$Ov53ilXuFW1iwPTl2m1vcOx58pa.M/wRBVetITW9FdirAdrfrYdp2\"}",
+      "ext": "{\"platform\": \"sanji91\", \"pwdEncryption\": \"$2a$10$z.HwuldsSwDU.P4DWCUtrOVdK40gV/WcTDLWE7i31Mm6qP1ZtsM0K\"}",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1

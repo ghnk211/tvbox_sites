@@ -56,7 +56,7 @@
       "name": "奇优影院_000000",
       "type": 3,
       "api": "./vod/movie/spider.py",
-      "ext": "{\"platform\": \"qiyoudy\", \"pwdEncryption\": \"$2a$10$T.ES18EtkAu61V/JWkAW4OOgOn3vHpZeE/d5YhR0zOiVM/1iQO6By\"}",
+      "ext": "{\"platform\": \"qiyoudy\", \"pwdEncryption\": \"$2a$10$kUqu6LSxcB7vWhFH.dz1DuLy5sJdh99wNUNWriLIgLOx35JZHHtqm\"}",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
@@ -76,7 +76,7 @@
       "name": "91三级片_000000",
       "type": 3,
       "api": "./vod/movie/spider.py",
-      "ext": "{\"platform\": \"sanji91\", \"pwdEncryption\": \"$2a$10$Ov53ilXuFW1iwPTl2m1vcOx58pa.M/wRBVetITW9FdirAdrfrYdp2\"}",
+      "ext": "{\"platform\": \"sanji91\", \"pwdEncryption\": \"$2a$10$z.HwuldsSwDU.P4DWCUtrOVdK40gV/WcTDLWE7i31Mm6qP1ZtsM0K\"}",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
@@ -346,7 +346,7 @@
       "name": "黄豆🪙_000000000",
       "type": 3,
       "api": "./vod/shortfilm/spider.py",
-      "ext": "{\"platform\": \"huangdou\", \"pwdEncryption\": \"$2a$10$MHCvSnZCLEEMBqEn4f4QR..RGM3tbMcbeG3Rnc/ZkA8jH2jBxeBpG\"}",
+      "ext": "{\"platform\": \"huangdou\", \"pwdEncryption\": \"$2a$10$F8Q44QPQEv9jonIyhFXgO.rksiXlmrDQ23hRc3lSwlEAxVtqob2d.\"}",
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1
@@ -356,7 +356,7 @@
       "name": "黄豆2_000000000",
       "type": 3,
       "api": "./vod/shortfilm/spider.py",
-      "ext": "{\"platform\": \"huangdou2\", \"pwdEncryption\": \"$2a$10$qwpEGkNWROZlmbF9drHivuUjlFug6mXHKzX77AbufZDmDSJbRAfE6\"}",
+      "ext": "{\"platform\": \"huangdou2\", \"pwdEncryption\": \"$2a$10$HGBct739jS3fpGLzXGPkeuWdTvl3f9x1r1XmDMg1RmWe2dc03ufLa\"}",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
@@ -366,7 +366,7 @@
       "name": "黄果_000000000",
       "type": 3,
       "api": "./vod/shortfilm/spider.py",
-      "ext": "{\"platform\": \"huangguo\", \"pwdEncryption\": \"$2a$10$eCEkTEVv0yXWUtjZ7Z5y/eb0DmjJ8wTNz0efKkPJHvjPkHczKWk2G\"}",
+      "ext": "{\"platform\": \"huangguo\", \"pwdEncryption\": \"$2a$10$yOBmZXblThqj6LpZWdr2FOmg3zkt7aXzT8IFqOCgWza0gWSjQUdRG\"}",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
@@ -376,7 +376,7 @@
       "name": "黄果2_000000000",
       "type": 3,
       "api": "./vod/shortfilm/spider.py",
-      "ext": "{\"platform\": \"huangguo2\", \"pwdEncryption\": \"$2a$10$qdLo/ylVScHZO2oO4PIJ/.Q1vEO9kQrDFvEVtujJEd81d2OIuh9Km\"}",
+      "ext": "{\"platform\": \"huangguo2\", \"pwdEncryption\": \"$2a$10$JJdMKbpn8ruLYac9oCNjDOUGO/8D44uc00jIGESSufnnyuzh5f3sO\"}",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
@@ -386,7 +386,7 @@
       "name": "黄菊_000000000",
       "type": 3,
       "api": "./vod/shortfilm/spider.py",
-      "ext": "{\"platform\": \"huangju\", \"pwdEncryption\": \"$2a$10$/X90JQYFByQFXAOCk5NUSucQO7J4SaD/wDidUFVO8oGyFo9WKmRs2\"}",
+      "ext": "{\"platform\": \"huangju\", \"pwdEncryption\": \"$2a$10$o97.vfcEgQfkLy3kt56uTu8Ehx1sCqifAGA6AUtHVNdOKxnzM6nsC\"}",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
@@ -406,7 +406,7 @@
       "name": "51短剧_000000000",
       "type": 3,
       "api": "./vod/shortfilm/spider.py",
-      "ext": "{\"platform\": \"dj51\", \"pwdEncryption\": \"$2a$10$nGMtJsnhuvxN6pmL4QnwU.n8s5UOETwKtIxDh4gqupH72/jKrbzfG\"}",
+      "ext": "{\"platform\": \"dj51\", \"pwdEncryption\": \"$2a$10$cvsGlXkNAc6ueqZRxNcSPOv2eN/ZJQGSJGWpubrL009B/Cpk1xQWO\"}",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
@@ -416,7 +416,7 @@
       "name": "橙果_000000000",
       "type": 3,
       "api": "./vod/shortfilm/spider.py",
-      "ext": "{\"platform\": \"chengguo\", \"pwdEncryption\": \"$2a$10$VewiuoDMvSdPmNJkTvkBAu3oliRNpFmT6J7WE0JcT3Qei8Vb/3vL.\"}",
+      "ext": "{\"platform\": \"chengguo\", \"pwdEncryption\": \"$2a$10$Bj2gjrvJLT5pkrMOJYm6c.OSTkQe.yrF4K.M8UTMlckMO4CaA2h5i\"}",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
@@ -436,7 +436,7 @@
       "name": "2048_000000000",
       "type": 3,
       "api": "./vod/shortfilm/spider.py",
-      "ext": "{\"platform\": \"md2048\", \"pwdEncryption\": \"$2a$10$rN6D3R.VJcdDwog7IGNjXesFAXDTxMpMjXoxOl0pf29IdsdGEwz12\"}",
+      "ext": "{\"platform\": \"md2048\", \"pwdEncryption\": \"$2a$10$K/C5R0mK.W7VyuYe125ucup9VYgic5TpmukgmLynSGodHhpECLAvK\"}",
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1
