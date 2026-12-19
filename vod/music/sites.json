@@ -9,7 +9,8 @@
       "ext": "{\"platform\": \"kuwo_music\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "4a5f2882d7eec5c3f769e30e47c99cfd94e2d823b25338fe2647375b19d27500"
     },
     {
       "key": "spider_qianqian",
@@ -19,7 +20,8 @@
       "ext": "{\"platform\": \"qianqian\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "4a5f2882d7eec5c3f769e30e47c99cfd94e2d823b25338fe2647375b19d27500"
     }
   ]
 }

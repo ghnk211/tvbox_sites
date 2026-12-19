@@ -9,7 +9,8 @@
       "ext": "{\"platform\": \"ximalaya\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "a3d62b748a36f7c962c61c8a01f19bb41c21632f98a692033af79c3dd25a9fd8"
     },
     {
       "key": "spider_yuetingba",
@@ -19,7 +20,8 @@
       "ext": "{\"platform\": \"yuetingba\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "a3d62b748a36f7c962c61c8a01f19bb41c21632f98a692033af79c3dd25a9fd8"
     },
     {
       "key": "spider_yitingshu",
@@ -29,7 +31,8 @@
       "ext": "{\"platform\": \"yitingshu\"}",
       "searchable": 0,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "a3d62b748a36f7c962c61c8a01f19bb41c21632f98a692033af79c3dd25a9fd8"
     },
     {
       "key": "spider_i275",
@@ -39,7 +42,8 @@
       "ext": "{\"platform\": \"i275\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "a3d62b748a36f7c962c61c8a01f19bb41c21632f98a692033af79c3dd25a9fd8"
     },
     {
       "key": "spider_tingyou",
@@ -49,7 +53,8 @@
       "ext": "{\"platform\": \"tingyou\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "a3d62b748a36f7c962c61c8a01f19bb41c21632f98a692033af79c3dd25a9fd8"
     }
   ]
 }

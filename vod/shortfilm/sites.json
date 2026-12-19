@@ -9,7 +9,8 @@
       "ext": "{\"platform\": \"hongguo\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_weiguan",
@@ -19,7 +20,8 @@
       "ext": "{\"platform\": \"weiguan\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_shanhai",
@@ -29,7 +31,8 @@
       "ext": "{\"platform\": \"shanhai\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_haokan",
@@ -39,7 +42,8 @@
       "ext": "{\"platform\": \"haokan\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_baidu",
@@ -49,7 +53,8 @@
       "ext": "{\"platform\": \"baidu\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_xingya",
@@ -59,7 +64,8 @@
       "ext": "{\"platform\": \"xingya\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_qimao",
@@ -69,7 +75,8 @@
       "ext": "{\"platform\": \"qimao\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_damang",
@@ -79,7 +86,8 @@
       "ext": "{\"platform\": \"damang\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_xifan",
@@ -89,7 +97,8 @@
       "ext": "{\"platform\": \"xifan\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_xingxing",
@@ -99,7 +108,8 @@
       "ext": "{\"platform\": \"xingxing\"}",
       "searchable": 0,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_yimi",
@@ -109,7 +119,8 @@
       "ext": "{\"platform\": \"yimi\"}",
       "searchable": 0,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_wusheng",
@@ -119,7 +130,8 @@
       "ext": "{\"platform\": \"wusheng\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_qixing",
@@ -129,7 +141,8 @@
       "ext": "{\"platform\": \"qixing\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_kuwo",
@@ -139,7 +152,8 @@
       "ext": "{\"platform\": \"kuwo\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_niuniu",
@@ -149,7 +163,8 @@
       "ext": "{\"platform\": \"niuniu\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_xifu",
@@ -159,7 +174,8 @@
       "ext": "{\"platform\": \"xifu\"}",
       "searchable": 0,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_souju",
@@ -169,7 +185,8 @@
       "ext": "{\"platform\": \"souju\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_wuwu",
@@ -179,57 +196,63 @@
       "ext": "{\"platform\": \"wuwu\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_huangdou",
       "name": "黄豆🪙_000000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"huangdou\", \"pwdEncryption\": \"$2a$10$F8Q44QPQEv9jonIyhFXgO.rksiXlmrDQ23hRc3lSwlEAxVtqob2d.\"}",
+      "ext": "{\"platform\": \"huangdou\", \"pwdEncryption\": \"$2a$10$G6XFjLgYkwQmOYho.nfaYuefwb6IKnNg7k4bktTGqcKVlIwhi9adu\"}",
       "searchable": 0,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_huangdou2",
       "name": "黄豆2_000000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"huangdou2\", \"pwdEncryption\": \"$2a$10$HGBct739jS3fpGLzXGPkeuWdTvl3f9x1r1XmDMg1RmWe2dc03ufLa\"}",
+      "ext": "{\"platform\": \"huangdou2\", \"pwdEncryption\": \"$2a$10$o5/n1wglxTpfny8nQpx3.uNbBeZXeBBmRfPr8XaDJXBRi29IPVe0y\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_huangguo",
       "name": "黄果_000000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"huangguo\", \"pwdEncryption\": \"$2a$10$yOBmZXblThqj6LpZWdr2FOmg3zkt7aXzT8IFqOCgWza0gWSjQUdRG\"}",
+      "ext": "{\"platform\": \"huangguo\", \"pwdEncryption\": \"$2a$10$5gohBYOQmW9wceyu9L36xesgb4iaAPOiCtFfL5zjWjGW04u1G1DU6\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_huangguo2",
       "name": "黄果2_000000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"huangguo2\", \"pwdEncryption\": \"$2a$10$JJdMKbpn8ruLYac9oCNjDOUGO/8D44uc00jIGESSufnnyuzh5f3sO\"}",
+      "ext": "{\"platform\": \"huangguo2\", \"pwdEncryption\": \"$2a$10$o9bLxqaZABNMxTSqIsW67O3q47aKu4WAN161VEbYDpFtJKYa3T.A6\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_huangju",
       "name": "黄菊_000000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"huangju\", \"pwdEncryption\": \"$2a$10$o97.vfcEgQfkLy3kt56uTu8Ehx1sCqifAGA6AUtHVNdOKxnzM6nsC\"}",
+      "ext": "{\"platform\": \"huangju\", \"pwdEncryption\": \"$2a$10$8OZvQgHP6ojL6Fn1LSuvCOS3RF/EiXMqzOlxbkaCuIk0MC8yzFKTu\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_yeguo",
@@ -239,27 +262,30 @@
       "ext": "{\"platform\": \"yeguo\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_dj51",
       "name": "51短剧_000000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"dj51\", \"pwdEncryption\": \"$2a$10$cvsGlXkNAc6ueqZRxNcSPOv2eN/ZJQGSJGWpubrL009B/Cpk1xQWO\"}",
+      "ext": "{\"platform\": \"dj51\", \"pwdEncryption\": \"$2a$10$DHdjnvqUyFc/J1PNvgFIa.Xfo8iVY3Ep2yatyy5fiWuutvV6xAJiG\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_chengguo",
       "name": "橙果_000000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"chengguo\", \"pwdEncryption\": \"$2a$10$Bj2gjrvJLT5pkrMOJYm6c.OSTkQe.yrF4K.M8UTMlckMO4CaA2h5i\"}",
+      "ext": "{\"platform\": \"chengguo\", \"pwdEncryption\": \"$2a$10$hUQo.2pPx0fCN6JanCJXYuByGFmGIchQCR/o6dpSK7Sp28rD/Q.KW\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_huanggua",
@@ -269,17 +295,19 @@
       "ext": "{\"platform\": \"huanggua\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_md2048",
       "name": "2048_000000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"md2048\", \"pwdEncryption\": \"$2a$10$K/C5R0mK.W7VyuYe125ucup9VYgic5TpmukgmLynSGodHhpECLAvK\"}",
+      "ext": "{\"platform\": \"md2048\", \"pwdEncryption\": \"$2a$10$hpaP68d/TcI8wh.g0uj3UOgiWFwJMHKBJ8K8xym1/IILN4ykH7wzq\"}",
       "searchable": 0,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     },
     {
       "key": "spider_canchi",
@@ -289,7 +317,96 @@
       "ext": "{\"platform\": \"canchi\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
+    },
+    {
+      "key": "spider_shiliu",
+      "name": "石榴短剧",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"shiliu\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
+    },
+    {
+      "key": "spider_yingke",
+      "name": "映刻短剧",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"yingke\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
+    },
+    {
+      "key": "spider_zaixian",
+      "name": "在线短剧",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"zaixian\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
+    },
+    {
+      "key": "spider_hema",
+      "name": "河马",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"hema\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
+    },
+    {
+      "key": "spider_fanguo",
+      "name": "饭果",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"fanguo\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
+    },
+    {
+      "key": "spider_xingguo",
+      "name": "星果",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"xingguo\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
+    },
+    {
+      "key": "spider_duanjudaquan",
+      "name": "短剧大全",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"duanjudaquan\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
+    },
+    {
+      "key": "spider_dushe",
+      "name": "毒舌短剧",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"dushe\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "scriptSha256": "dfc62def7e05b4d19ff971f73a014352114ddbede67452611b7cc697deb1741c"
     }
   ]
 }

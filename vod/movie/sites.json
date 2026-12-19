@@ -6,10 +6,11 @@
       "name": "奇优影院_000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"qiyoudy\", \"pwdEncryption\": \"$2a$10$kUqu6LSxcB7vWhFH.dz1DuLy5sJdh99wNUNWriLIgLOx35JZHHtqm\"}",
+      "ext": "{\"platform\": \"qiyoudy\", \"pwdEncryption\": \"$2a$10$/oJCgbau9AEsderIp2G7b.CEYeFtMETJsA8o8daHmBI341QnHY1LW\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "65102b09db16fc9a940e277bce007919313de9fe35fe4e849583240e6413a607"
     },
     {
       "key": "spider_olevod",
@@ -19,17 +20,19 @@
       "ext": "{\"platform\": \"olevod\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "65102b09db16fc9a940e277bce007919313de9fe35fe4e849583240e6413a607"
     },
     {
       "key": "spider_sanji91",
       "name": "91三级片_000000",
       "type": 3,
       "api": "./spider.py",
-      "ext": "{\"platform\": \"sanji91\", \"pwdEncryption\": \"$2a$10$z.HwuldsSwDU.P4DWCUtrOVdK40gV/WcTDLWE7i31Mm6qP1ZtsM0K\"}",
+      "ext": "{\"platform\": \"sanji91\", \"pwdEncryption\": \"$2a$10$nq8rVd9uvDyt.KjH9PkMC./RczP893bEIdiIL1ajeU.Tf6Zv/GxVq\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "65102b09db16fc9a940e277bce007919313de9fe35fe4e849583240e6413a607"
     },
     {
       "key": "spider_goldmedal",
@@ -39,7 +42,8 @@
       "ext": "{\"platform\": \"goldmedal\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "65102b09db16fc9a940e277bce007919313de9fe35fe4e849583240e6413a607"
     },
     {
       "key": "spider_aigua",
@@ -49,7 +53,8 @@
       "ext": "{\"platform\": \"aigua\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "65102b09db16fc9a940e277bce007919313de9fe35fe4e849583240e6413a607"
     },
     {
       "key": "spider_wencai",
@@ -59,7 +64,8 @@
       "ext": "{\"platform\": \"wencai\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "65102b09db16fc9a940e277bce007919313de9fe35fe4e849583240e6413a607"
     },
     {
       "key": "spider_dongpiandi",
@@ -69,7 +75,8 @@
       "ext": "{\"platform\": \"dongpiandi\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "65102b09db16fc9a940e277bce007919313de9fe35fe4e849583240e6413a607"
     },
     {
       "key": "spider_hetun",
@@ -79,7 +86,8 @@
       "ext": "{\"platform\": \"hetun\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "65102b09db16fc9a940e277bce007919313de9fe35fe4e849583240e6413a607"
     },
     {
       "key": "spider_duoduo",
@@ -89,7 +97,63 @@
       "ext": "{\"platform\": \"duoduo\"}",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 1
+      "filterable": 1,
+      "scriptSha256": "65102b09db16fc9a940e277bce007919313de9fe35fe4e849583240e6413a607"
+    },
+    {
+      "key": "spider_dm845",
+      "name": "动漫巴士",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"dm845\"}",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "scriptSha256": "65102b09db16fc9a940e277bce007919313de9fe35fe4e849583240e6413a607"
+    },
+    {
+      "key": "spider_ghgdm",
+      "name": "共和国动漫",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"ghgdm\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "scriptSha256": "65102b09db16fc9a940e277bce007919313de9fe35fe4e849583240e6413a607"
+    },
+    {
+      "key": "spider_hmgdm",
+      "name": "哈密瓜动漫",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"hmgdm\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "scriptSha256": "65102b09db16fc9a940e277bce007919313de9fe35fe4e849583240e6413a607"
+    },
+    {
+      "key": "spider_skr",
+      "name": "樱之空",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"skr\"}",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1,
+      "scriptSha256": "65102b09db16fc9a940e277bce007919313de9fe35fe4e849583240e6413a607"
+    },
+    {
+      "key": "spider_vtt6",
+      "name": "樱花动漫",
+      "type": 3,
+      "api": "./spider.py",
+      "ext": "{\"platform\": \"vtt6\"}",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1,
+      "scriptSha256": "65102b09db16fc9a940e277bce007919313de9fe35fe4e849583240e6413a607"
     }
   ]
 }
